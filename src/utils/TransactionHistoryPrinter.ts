@@ -1,6 +1,6 @@
 import { ITransactionHistoryPrinter } from "../interfaces/ITransactionHistoryPrinter";
 import { Transaction } from "../models/Transaction";
-class TransactionHistoryPrinter implements ITransactionHistoryPrinter {
+export class TransactionHistoryPrinter implements ITransactionHistoryPrinter {
     print(transaction: Transaction[]): void {
         if (transaction.length === 0) {
             console.log("No Transaction yet.");
