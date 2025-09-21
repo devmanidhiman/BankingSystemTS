@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "outDir": "./js-file",
+    "rootDir": "./src",
+    "target": "ES6",
+    "module": "commonjs",
+    "strict": true,
+    "esModuleInterop": true
+  }
+}
